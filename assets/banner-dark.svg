@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="CCcheng090 — AI Multi-Agent Systems, Financial Data Engineering, and Full-Stack">
+  <defs>
+    <clipPath id="card-clip-dark">
+      <rect x="0.5" y="0.5" width="1199" height="259" rx="12"/>
+    </clipPath>
+    <linearGradient id="bg-grad-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0E11"/>
+      <stop offset="65%" stop-color="#0D1219"/>
+      <stop offset="100%" stop-color="#0B1117"/>
+    </linearGradient>
+    <radialGradient id="glow-emerald-dark" cx="82%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#0ECB81" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#0B0E11" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ma-stroke-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="60%" stop-color="#38BDF8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0ECB81" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="area-fill-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0ECB81" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0ECB81" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#card-clip-dark)">
+    <!-- Canvas background -->
+    <rect width="1200" height="260" fill="url(#bg-grad-dark)"/>
+    <rect width="1200" height="260" fill="url(#glow-emerald-dark)"/>
+
+    <!-- Subtle terminal grid -->
+    <g stroke="#161D27" stroke-width="1">
+      <line x1="0" y1="52" x2="1200" y2="52"/>
+      <line x1="0" y1="104" x2="1200" y2="104"/>
+      <line x1="0" y1="156" x2="1200" y2="156"/>
+      <line x1="0" y1="208" x2="1200" y2="208"/>
+      <line x1="120" y1="0" x2="120" y2="260"/>
+      <line x1="240" y1="0" x2="240" y2="260"/>
+      <line x1="360" y1="0" x2="360" y2="260"/>
+      <line x1="480" y1="0" x2="480" y2="260"/>
+      <line x1="600" y1="0" x2="600" y2="260"/>
+      <line x1="720" y1="0" x2="720" y2="260"/>
+      <line x1="840" y1="0" x2="840" y2="260"/>
+      <line x1="960" y1="0" x2="960" y2="260"/>
+      <line x1="1080" y1="0" x2="1080" y2="260"/>
+    </g>
+
+    <!-- Right-side chart panel backdrop -->
+    <rect x="752" y="28" width="404" height="176" rx="8" fill="#0F141C" fill-opacity="0.72" stroke="#1E2736" stroke-width="1"/>
+    <!-- Chart panel header -->
+    <text x="770" y="50" fill="#848E9C" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.6">CCCHENG / BUILD</text>
+    <text x="1138" y="50" text-anchor="end" fill="#0ECB81" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">DETERMINISTIC + AI</text>
+    <line x1="752" y1="62" x2="1156" y2="62" stroke="#1B2330" stroke-width="1"/>
+
+    <!-- Subtle area under moving average -->
+    <path d="M 776 168 C 824 164, 858 144, 902 140 C 946 136, 982 114, 1026 108 C 1068 102, 1096 86, 1134 78 L 1134 192 L 776 192 Z" fill="url(#area-fill-dark)"/>
+
+    <!-- Subtle volume bars at bottom of chart -->
+    <g opacity="0.32">
+      <rect x="776" y="180" width="12" height="12" rx="1" fill="#0ECB81"/>
+      <rect x="802" y="184" width="12" height="8" rx="1" fill="#F6465D"/>
+      <rect x="828" y="176" width="12" height="16" rx="1" fill="#0ECB81"/>
+      <rect x="854" y="172" width="12" height="20" rx="1" fill="#0ECB81"/>
+      <rect x="880" y="181" width="12" height="11" rx="1" fill="#F6465D"/>
+      <rect x="906" y="175" width="12" height="17" rx="1" fill="#0ECB81"/>
+      <rect x="932" y="178" width="12" height="14" rx="1" fill="#0ECB81"/>
+      <rect x="958" y="183" width="12" height="9" rx="1" fill="#F6465D"/>
+      <rect x="984" y="169" width="12" height="23" rx="1" fill="#0ECB81"/>
+      <rect x="1010" y="173" width="12" height="19" rx="1" fill="#0ECB81"/>
+      <rect x="1036" y="179" width="12" height="13" rx="1" fill="#F6465D"/>
+      <rect x="1062" y="168" width="12" height="24" rx="1" fill="#0ECB81"/>
+      <rect x="1088" y="166" width="12" height="26" rx="1" fill="#0ECB81"/>
+      <rect x="1114" y="162" width="12" height="30" rx="1" fill="#0ECB81"/>
+    </g>
+
+    <!-- Stylized candlestick sequence -->
+    <g stroke-linecap="round">
+      <!-- 1 green -->
+      <line x1="782" y1="146" x2="782" y2="174" stroke="#0ECB81" stroke-width="1.5"/>
+      <rect x="777" y="153" width="10" height="15" rx="1.5" fill="#0ECB81"/>
+      <!-- 2 red -->
+      <line x1="808" y1="150" x2="808" y2="170" stroke="#F6465D" stroke-width="1.5"/>
+      <rect x="803" y="155" width="10" height="10" rx="1.5" fill="#F6465D"/>
+      <!-- 3 green -->
+      <line x1="834" y1="136" x2="834" y2="164" stroke="#0ECB81" stroke-width="1.5"/>
+      <rect x="829" y="142" width="10" height="17" rx="1.5" fill="#0ECB81"/>
+      <!-- 4 green -->
+      <line x1="860" y1="124" x2="860" y2="152" stroke="#0ECB81" stroke-width="1.5"/>
+      <rect x="855" y="130" width="10" height="16" rx="1.5" fill="#0ECB81"/>
+      <!-- 5 red -->
+      <line x1="886" y1="128" x2="886" y2="150" stroke="#F6465D" stroke-width="1.5"/>
+      <rect x="881" y="133" width="10" height="11" rx="1.5" fill="#F6465D"/>
+      <!-- 6 green -->
+      <line x1="912" y1="118" x2="912" y2="146" stroke="#0ECB81" stroke-width="1.5"/>
+      <rect x="907" y="124" width="10" height="16" rx="1.5" fill="#0ECB81"/>
+      <!-- 7 green -->
+      <line x1="938" y1="112" x2="938" y2="136" stroke="#0ECB81" stroke-width="1.5"/>
+      <rect x="933" y="117" width="10" height="13" rx="1.5" fill="#0ECB81"/>
+      <!-- 8 red -->
+      <line x1="964" y1="116" x2="964" y2="138" stroke="#F6465D" stroke-width="1.5"/>
+      <rect x="959" y="121" width="10" height="10" rx="1.5" fill="#F6465D"/>
+      <!-- 9 green -->
+      <line x1="990" y1="98" x2="990" y2="128" stroke="#0ECB81" stroke-width="1.5"/>
+      <rect x="985" y="104" width="10" height="19" rx="1.5" fill="#0ECB81"/>
+      <!-- 10 green -->
+      <line x1="1016" y1="92" x2="1016" y2="116" stroke="#0ECB81" stroke-width="1.5"/>
+      <rect x="1011" y="98" width="10" height="13" rx="1.5" fill="#0ECB81"/>
+      <!-- 11 red -->
+      <line x1="1042" y1="96" x2="1042" y2="118" stroke="#F6465D" stroke-width="1.5"/>
+      <rect x="1037" y="101" width="10" height="11" rx="1.5" fill="#F6465D"/>
+      <!-- 12 green -->
+      <line x1="1068" y1="84" x2="1068" y2="112" stroke="#0ECB81" stroke-width="1.5"/>
+      <rect x="1063" y="90" width="10" height="16" rx="1.5" fill="#0ECB81"/>
+      <!-- 13 green -->
+      <line x1="1094" y1="76" x2="1094" y2="102" stroke="#0ECB81" stroke-width="1.5"/>
+      <rect x="1089" y="82" width="10" height="14" rx="1.5" fill="#0ECB81"/>
+      <!-- 14 green (latest) -->
+      <line x1="1120" y1="68" x2="1120" y2="94" stroke="#0ECB81" stroke-width="1.5"/>
+      <rect x="1115" y="73" width="10" height="15" rx="1.5" fill="#0ECB81"/>
+    </g>
+
+    <!-- Moving average curve + active price dashed line -->
+    <path d="M 776 168 C 824 164, 858 144, 902 140 C 946 136, 982 114, 1026 108 C 1068 102, 1096 86, 1134 78" fill="none" stroke="url(#ma-stroke-dark)" stroke-width="2" stroke-linecap="round"/>
+    <line x1="752" y1="78" x2="1156" y2="78" stroke="#0ECB81" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="3 4"/>
+    <circle cx="1134" cy="78" r="3.5" fill="#0ECB81"/>
+    <circle cx="1134" cy="78" r="7" fill="#0ECB81" fill-opacity="0.22"/>
+
+    <!-- Left-side identity block -->
+    <!-- Status pill -->
+    <rect x="48" y="34" width="238" height="26" rx="13" fill="#131A24" stroke="#1F2B3B" stroke-width="1"/>
+    <circle cx="66" cy="47" r="4" fill="#0ECB81"/>
+    <text x="79" y="51" fill="#A5B4C6" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.5">RESEARCH TERMINAL · ACTIVE</text>
+
+    <!-- Handle -->
+    <text x="48" y="122" fill="#EAECEF" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-1">CCcheng090</text>
+
+    <!-- Subtitle -->
+    <text x="48" y="158" fill="#94A3B8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="400">AI Multi-Agent Systems · Financial Data Engineering · Full-Stack</text>
+
+    <!-- Tagline -->
+    <text x="48" y="190" fill="#6E7887" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="13">deterministic risk boundaries first  //  evidence-backed agents  //  zero hype</text>
+
+    <!-- Bottom metadata bar -->
+    <line x1="48" y1="220" x2="1156" y2="220" stroke="#1A2230" stroke-width="1"/>
+    <text x="48" y="241" fill="#6E7887" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">FOCUS: <tspan fill="#EAECEF">FinScope (A-Share Multi-Agent Briefing)</tspan></text>
+    <text x="1156" y="241" text-anchor="end" fill="#6E7887" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">PYTHON · FASTAPI · LANGGRAPH · REACT · TYPESCRIPT</text>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.5" y="0.5" width="1199" height="259" rx="12" fill="none" stroke="#1E2736" stroke-width="1"/>
+</svg>
